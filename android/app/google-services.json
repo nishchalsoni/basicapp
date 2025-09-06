@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "557490072132",
+    "project_id": "basicapp-90498",
+    "storage_bucket": "basicapp-90498.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:557490072132:android:76947fb7334a71f2d5ea11",
+        "android_client_info": {
+          "package_name": "com.basicapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkJ0-Dqav06ngu7diowLuniP-YtwTRSCQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
